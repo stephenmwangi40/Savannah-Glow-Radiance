@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savannah Glow Beauty Salon - Kenya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Savannah Glow</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#" class="book-now">Book Now</a></li>
+            <li><a href="#" class="user-account">My Account</a></li>
+        </ul>
+        <button class="theme-toggle"><i class="fas fa-adjust"></i></button>
+    </nav>
+
+    <!-- Promotions Pop-up -->
+    <div class="promo-modal">
+        <div class="promo-content">
+            <span class="close-promo">×</span>
+            <h2>Special Offer!</h2>
+            <p>Get 20% off your first booking with Savannah Glow! Use code: GLOW20</p>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="particles"></div>
+        <div class="hero-content">
+            <h1 class="animate-text">Welcome to Savannah Glow</h1>
+            <p class="animate-text">Radiate Beauty with a Kenyan Touch</p>
+            <a href="#services" class="btn animate-btn">Discover the Glow</a>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="hair">Hair</button>
+            <button class="filter-btn" data-filter="nails">Nails</button>
+            <button class="filter-btn" data-filter="spa">Spa</button>
+        </div>
+        <div class="services-grid">
+            <div class="service-card" data-category="hair">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Hair Styling">
+                <h3>Hair Styling</h3>
+                <p>From braids to blowouts, we bring out your natural beauty.</p>
+                <p class="price">KSh 2,500</p>
+                <div class="reviews">
+                    <h4>Reviews</h4>
+                    <div class="rating">★★★★★ (5/5)</div>
+                    <p>"Amazing service!" - Amina</p>
+                    <form class="review-form">
+                        <input type="text" placeholder="Your review..." required>
+                        <select required>
+                            <option value="5">5 Stars</option>
+                            <option value="4">4 Stars</option>
+                            <option value="3">3 Stars</option>
+                            <option value="2">2 Stars</option>
+                            <option value="1">1 Star</option>
+                        </select>
+                        <button type="submit" class="btn">Submit Review</button>
+                    </form>
+                </div>
+            </div>
+            <div class="service-card" data-category="nails">
+                <img src="https://images.unsplash.com/photo-1627483262112-039e9a0a0f16" alt="Nail Art">
+                <h3>Nail Art</h3>
+                <p>Stunning manicures and pedicures with a pink flair.</p>
+                <p class="price">KSh 1,200</p>
+                <div class="reviews">
+                    <h4>Reviews</h4>
+                    <div class="rating">★★★★☆ (4/5)</div>
+                    <p>"Loved the designs!" - Wanjiku</p>
+                    <form class="review-form">
+                        <input type="text" placeholder="Your review..." required>
+                        <select required>
+                            <option value="5">5 Stars</option>
+                            <option value="4">4 Stars</option>
+                            <option value="3">3 Stars</option>
+                            <option value="2">2 Stars</option>
+                            <option value="1">1 Star</option>
+                        </select>
+                        <button type="submit" class="btn">Submit Review</button>
+                    </form>
+                </div>
+            </div>
+            <div class="service-card" data-category="spa">
+                <img src="https://images.unsplash.com/photo-1740482801914-6b6b928ba062?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Spa Treatments">
+                <h3>Spa Treatments</h3>
+                <p>Relax with our luxurious massages and facials.</p>
+                <p class="price">KSh 3,000</p>
+                <div class="reviews">
+                    <h4>Reviews</h4>
+                    <div class="rating">★★★★★ (5/5)</div>
+                    <p>"So relaxing!" - Fatuma</p>
+                    <form class="review-form">
+                        <input type="text" placeholder="Your review..." required>
+                        <select required>
+                            <option value="5">5 Stars</option>
+                            <option value="4">4 Stars</option>
+                            <option value="3">3 Stars</option>
+                            <option value="2">2 Stars</option>
+                            <option value="1">1 Star</option>
+                        </select>
+                        <button type="submit" class="btn">Submit Review</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Calculator -->
+    <section id="pricing" class="pricing">
+        <h2 class="section-title">Calculate Your Glow</h2>
+        <div class="pricing-calculator">
+            <h3>Select Services:</h3>
+            <label><input type="checkbox" value="2500" data-name="Hair Styling"> Hair Styling (KSh 2,500)</label>
+            <label><input type="checkbox" value="1200" data-name="Nail Art"> Nail Art (KSh 1,200)</label>
+            <label><input type="checkbox" value="3000" data-name="Spa Treatment"> Spa Treatment (KSh 3,000)</label>
+            <p>Total: <span id="total-price">KSh 0</span></p>
+            <button class="btn" id="book-selected">Book Selected Services</button>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <h2 class="section-title">Our Work</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Work 1"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1627483262112-039e9a0a0f16" alt="Work 2"></div>
+            <div class="gallery-item"><img src="https://plus.unsplash.com/premium_photo-1734543932038-6bb3d024f5a0?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Work 3"></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Work 4"></div>
+        </div>
+        <div class="lightbox">
+            <span class="close-lightbox">×</span>
+            <img class="lightbox-img" src="" alt="Lightbox Image">
+        </div>
+        <div class="before-after">
+            <h3>Before & After Transformation</h3>
+            <div class="before-after-slider">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Before" class="before-img">
+                <img src="https://images.unsplash.com/photo-1627483262112-039e9a0a0f16" alt="After" class="after-img">
+                <input type="range" min="0" max="100" value="50" class="slider" id="before-after-slider">
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <div class="carousel">
+            <div class="carousel-item active">
+                <p>"Savannah Glow transformed my look! I felt like a queen!"</p>
+                <h4>— Amina K.</h4>
+            </div>
+            <div class="carousel-item">
+                <p>"The spa treatments are pure magic. I leave feeling reborn!"</p>
+                <h4>— Wanjiku M.</h4>
+            </div>
+            <div class="carousel-item">
+                <p>"Their nail art is stunning! Best salon in Nairobi!"</p>
+                <h4>— Fatuma S.</h4>
+            </div>
+        </div>
+        <div class="carousel-controls">
+            <button class="prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <h2 class="section-title">Visit Us!</h2>
+        <p>Located in the heart of Nairobi, Kenya</p>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8159178093387!2d36.82194631475395!3d-1.283253399071771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zM8KwMTcnMDAuMCJTIDM2wrA0OScxOC4wIkU!5e0!3m2!1sen!2sus!4v1634567891234" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal">
+        <div class="modal-content">
+            <span class="close-modal">×</span>
+            <h2>Book Your Appointment</h2>
+            <form id="booking-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <select required>
+                    <option value="" disabled selected>Select Service</option>
+                    <option value="hair">Hair Styling</option>
+                    <option value="nails">Nail Art</option>
+                    <option value="spa">Spa Treatments</option>
+                </select>
+                <input type="date" required>
+                <input type="time" required>
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- User Account Modal -->
+    <div class="account-modal">
+        <div class="account-content">
+            <span class="close-account">×</span>
+            <div class="auth-forms">
+                <div class="login-form">
+                    <h2>Login</h2>
+                    <form id="login-form">
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Password" required>
+                        <button type="submit" class="btn">Login</button>
+                    </form>
+                    <p>Not registered? <a href="#" class="switch-to-register">Create an account</a></p>
+                </div>
+                <div class="register-form" style="display: none;">
+                    <h2>Register</h2>
+                    <form id="register-form">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email" required>
+                        <input type="password" placeholder="Password" required>
+                        <button type="submit" class="btn">Register</button>
+                    </form>
+                    <p>Already have an account? <a href="#" class="switch-to-login">Login</a></p>
+                </div>
+            </div>
+            <div class="account-dashboard" style="display: none;">
+                <h2>Welcome, <span id="user-name">User</span>!</h2>
+                <h3>Your Booking History</h3>
+                <ul id="booking-history"></ul>
+                <button class="btn logout-btn">Logout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Chat -->
+    <div class="chat-widget">
+        <button class="chat-toggle"><i class="fas fa-comment"></i> Chat with Us!</button>
+        <div class="chat-box">
+            <div class="chat-header">
+                <span>Savannah Glow Support</span>
+                <span class="close-chat">×</span>
+            </div>
+            <div class="chat-body">
+                <p>Hello! How can we help you today?</p>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 Savannah Glow Beauty Salon. All Rights Reserved.</p>
+        <p>Nairobi, Kenya | info@savannahglow.co.ke</p>
+        <div class="newsletter">
+            <h3>Stay in the Glow</h3>
+            <form id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
